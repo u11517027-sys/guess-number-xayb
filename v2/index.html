@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>猜數字 XAYB - v2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <span class="tag">v2 次數限制版</span>
+    <h1>猜數字遊戲（XAYB）</h1>
+    <p class="desc">請輸入 4 位不重複數字，限 10 次內猜中！</p>
+    <p class="status">剩餘次數：<strong id="left-count">10</strong> 次</p>
+
+    <div class="input-row">
+      <input id="guess-input" type="text" maxlength="4" placeholder="例如：1256" autofocus />
+      <button id="guess-btn">猜測</button>
+      <button id="reset-btn" class="secondary">重開</button>
+    </div>
+
+    <p id="msg" class="msg"></p>
+    <ul id="history" class="history"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

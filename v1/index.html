@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>猜數字 XAYB - v1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <span class="tag">v1 基礎版</span>
+    <h1>猜數字遊戲（XAYB）</h1>
+    <p class="desc">請輸入 4 位不重複數字（A：數字對且位置對；B：數字對但位置錯）</p>
+
+    <div class="input-row">
+      <input id="guess-input" type="text" maxlength="4" placeholder="例如：1234" autofocus />
+      <button id="guess-btn">猜測</button>
+      <button id="reset-btn" class="secondary">重開</button>
+    </div>
+
+    <p id="msg" class="msg"></p>
+    <ul id="history" class="history"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
