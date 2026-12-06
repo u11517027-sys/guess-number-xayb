@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>猜數字 XAYB - v3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <span class="tag">v3 位數與功能升級版</span>
+    <h1>猜數字遊戲（XAYB）</h1>
+    <p class="desc">可自由選擇 3 位數或 4 位數（數字不重複），限 10 次內猜中！</p>
+
+    <div class="toolbar">
+      <label>
+        位數模式：
+        <select id="digits-select">
+          <option value="4" selected>4 位數（標準）</option>
+          <option value="3">3 位數（入門）</option>
+        </select>
+      </label>
+      <button id="reveal-btn" class="ghost">偷看答案</button>
+    </div>
+
+    <p class="status">剩餘次數：<strong id="left-count">10</strong> 次</p>
+
+    <div class="input-row">
+      <input id="guess-input" type="text" maxlength="4" placeholder="請輸入不重複數字" autofocus />
+      <button id="guess-btn">猜測</button>
+      <button id="reset-btn" class="secondary">重開</button>
+    </div>
+
+    <p id="msg" class="msg"></p>
+    <ul id="history" class="history"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

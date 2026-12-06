@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>猜數字 XAYB - v4 完整版</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <span class="tag">v4 完整進階版</span>
+    <h1>猜數字遊戲（XAYB）</h1>
+    <p class="desc">支援 3 / 4 位數切換、單字提示與本機最佳紀錄</p>
+
+    <div class="toolbar">
+      <label>
+        位數模式：
+        <select id="digits-select">
+          <option value="4" selected>4 位數（標準）</option>
+          <option value="3">3 位數（入門）</option>
+        </select>
+      </label>
+      <div class="btn-group">
+        <button id="hint-btn" class="ghost">給個提示</button>
+        <button id="reveal-btn" class="ghost">看答案</button>
+      </div>
+    </div>
+
+    <div class="stats-bar">
+      <span>剩餘次數：<strong id="left-count">10</strong></span>
+      <span>最佳紀錄：<strong id="best-record">尚無</strong></span>
+    </div>
+
+    <div class="input-row">
+      <input id="guess-input" type="text" maxlength="4" placeholder="請輸入不重複數字" autofocus />
+      <button id="guess-btn">猜測</button>
+      <button id="reset-btn" class="secondary">重開</button>
+    </div>
+
+    <p id="msg" class="msg"></p>
+    <ul id="history" class="history"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
